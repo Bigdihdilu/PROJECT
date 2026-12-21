@@ -35,4 +35,4 @@ export function initRegister(navigate) {
             event.preventDefault();
             // Handle registration logic here
             alert("Aquí conectaremos la autenticación.");
-        });
+        });}
